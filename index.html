@@ -47,7 +47,7 @@
         header {
             background: #ffffff;
             border-bottom: 1px solid #f0f0f0;
-            padding: 10px 16px;
+            padding: 12px 20px;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -59,12 +59,13 @@
         .header-logo {
             display: flex;
             align-items: center;
-            height: 42px;
+            height: 52px; /* 로고 높이 확대 */
         }
 
         .header-logo img {
-            max-height: 40px;
-            max-width: 200px;
+            height: 48px;
+            width: auto;
+            max-width: 260px;
             object-fit: contain;
         }
 
@@ -72,9 +73,9 @@
             background: #f1f1f1;
             border: 1px solid #ddd;
             color: #555;
-            padding: 6px 10px;
+            padding: 7px 12px;
             border-radius: 6px;
-            font-size: 11px;
+            font-size: 12px;
             font-weight: bold;
             cursor: pointer;
         }
@@ -83,7 +84,7 @@
         .hero-container {
             position: relative;
             width: 100%;
-            height: 250px;
+            height: 280px;
             background: #2b0014;
             overflow: hidden;
         }
@@ -98,28 +99,31 @@
         .hero-overlay {
             position: absolute;
             inset: 0;
-            background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.7) 100%);
+            background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.75) 100%);
             display: flex;
             flex-direction: column;
             justify-content: flex-end;
-            padding: 20px 16px;
+            padding: 24px 20px;
             color: white;
+            max-width: 1100px;
+            margin: auto;
         }
 
         .hero-overlay h1 {
-            font-size: 22px;
+            font-size: 24px;
             font-weight: 800;
             margin-bottom: 4px;
         }
 
         .hero-overlay p {
-            font-size: 13px;
+            font-size: 14px;
             color: #f0f0f0;
         }
 
-        /* 공식 룩북 배너 링크 */
+        /* 크레빅 공식 룩북 배너 링크 */
         .lookbook-link-banner {
-            margin: 16px;
+            max-width: 1000px;
+            margin: 16px auto;
             padding: 14px 18px;
             background: linear-gradient(135deg, #fdf2f7 0%, #fae1ed 100%);
             border: 1px solid #f2c7dc;
@@ -129,6 +133,7 @@
             align-items: center;
             text-decoration: none;
             color: var(--primary);
+            width: calc(100% - 32px);
         }
         .lookbook-link-banner .txt-main {
             font-weight: 800;
@@ -144,7 +149,7 @@
         /* 4. 테마 선택 탭바 */
         .theme-nav-wrapper {
             position: sticky;
-            top: 63px;
+            top: 76px;
             background: #ffffff;
             z-index: 90;
             border-bottom: 1px solid #eee;
@@ -156,6 +161,8 @@
             gap: 8px;
             overflow-x: auto;
             padding: 0 16px;
+            max-width: 1000px;
+            margin: auto;
             scrollbar-width: none;
         }
         .theme-nav::-webkit-scrollbar {
@@ -180,20 +187,25 @@
             border-color: var(--primary);
         }
 
-        /* 5. 테마별 상품 수평 스크롤 컨테이너 */
+        /* 5. 상품 목록 컨테이너 */
+        .main-content {
+            max-width: 1000px;
+            margin: auto;
+        }
+
         .section-box {
-            padding: 20px 0 10px;
+            padding: 24px 16px 12px;
         }
 
         .section-title-wrap {
-            padding: 0 16px 10px;
             display: flex;
             justify-content: space-between;
             align-items: baseline;
+            margin-bottom: 12px;
         }
 
         .section-title {
-            font-size: 17px;
+            font-size: 18px;
             font-weight: 800;
             color: #111;
         }
@@ -205,9 +217,9 @@
 
         .horizontal-scroll-list {
             display: flex;
-            gap: 12px;
+            gap: 14px;
             overflow-x: auto;
-            padding: 4px 16px 16px;
+            padding: 4px 0 16px;
             scroll-snap-type: x mandatory;
             scrollbar-width: none;
         }
@@ -215,19 +227,20 @@
             display: none;
         }
 
-        /* 모바일 상품 카드 */
+        /* 모바일/PC 상품 카드 */
         .product-card {
-            flex: 0 0 165px;
+            flex: 0 0 170px;
             background: #ffffff;
             border: 1px solid #ebebeb;
             border-radius: 12px;
             overflow: hidden;
             scroll-snap-align: start;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
             display: flex;
             flex-direction: column;
             position: relative;
             cursor: pointer;
+            transition: transform 0.15s ease;
         }
         .product-card:active {
             transform: scale(0.98);
@@ -235,23 +248,23 @@
 
         .product-img {
             width: 100%;
-            height: 195px;
+            height: 200px;
             object-fit: cover;
-            background: #eee;
+            background: #f0f0f0;
         }
 
         .product-info {
-            padding: 10px;
+            padding: 12px;
             display: flex;
             flex-direction: column;
             flex-grow: 1;
         }
 
         .prod-tag {
-            font-size: 10px;
+            font-size: 11px;
             font-weight: 700;
             color: var(--primary);
-            margin-bottom: 2px;
+            margin-bottom: 3px;
         }
 
         .prod-title {
@@ -273,11 +286,11 @@
             display: -webkit-box;
             -webkit-line-clamp: 2;
             -webkit-box-orient: vertical;
-            margin-bottom: 6px;
+            margin-bottom: 8px;
         }
 
         .prod-price {
-            font-size: 13px;
+            font-size: 14px;
             font-weight: 800;
             color: var(--primary);
             margin-top: auto;
@@ -311,25 +324,26 @@
             background: rgba(0, 0, 0, 0.65);
             z-index: 2000;
             justify-content: center;
-            align-items: flex-end;
+            align-items: center;
+            padding: 16px;
             backdrop-filter: blur(3px);
         }
 
         .modal-content {
             background: #ffffff;
             width: 100%;
-            max-width: 520px;
+            max-width: 480px;
             max-height: 85vh;
-            border-radius: 20px 20px 0 0;
+            border-radius: 16px;
             overflow-y: auto;
             position: relative;
             padding: 20px;
-            animation: slideUp 0.25s ease-out;
+            animation: popIn 0.2s ease-out;
         }
 
-        @keyframes slideUp {
-            from { transform: translateY(100%); }
-            to { transform: translateY(0); }
+        @keyframes popIn {
+            from { transform: scale(0.95); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
         }
 
         .modal-close-btn {
@@ -352,9 +366,9 @@
 
         .modal-img {
             width: 100%;
-            height: 300px;
+            height: 280px;
             object-fit: cover;
-            border-radius: 12px;
+            border-radius: 10px;
             margin-bottom: 15px;
         }
 
@@ -399,7 +413,7 @@
             margin-bottom: 0;
         }
         .modal-spec-item strong {
-            width: 75px;
+            width: 80px;
             color: #444;
         }
 
@@ -424,26 +438,28 @@
             font-weight: bold;
         }
 
-        /* 7. 매장 상세 안내 섹션 */
+        /* 7. 매장 상세 안내 */
         .store-section {
-            padding: 25px 16px;
+            padding: 30px 16px;
             background: var(--bg-gray);
-            margin-top: 20px;
+            margin-top: 30px;
             border-top: 1px solid #eee;
         }
 
         .store-card {
             background: white;
             border-radius: 12px;
-            padding: 18px;
+            padding: 20px;
             border: 1px solid #e8e8e8;
+            max-width: 1000px;
+            margin: auto;
         }
 
         .store-info-row {
             display: flex;
             align-items: flex-start;
             margin-bottom: 12px;
-            font-size: 13px;
+            font-size: 14px;
         }
 
         .store-info-row:last-child {
@@ -452,14 +468,14 @@
 
         .store-info-row i {
             color: var(--primary);
-            width: 22px;
-            font-size: 15px;
+            width: 24px;
+            font-size: 16px;
             margin-top: 2px;
         }
 
         .store-info-row .label {
             font-weight: bold;
-            width: 65px;
+            width: 70px;
             color: #333;
         }
 
@@ -489,7 +505,7 @@
             justify-content: center;
             align-items: center;
             text-decoration: none;
-            font-size: 11px;
+            font-size: 12px;
             font-weight: 700;
             gap: 3px;
         }
@@ -510,7 +526,8 @@
             background: #fff0f5;
             border: 2px dashed var(--primary);
             padding: 16px;
-            margin: 16px;
+            margin: 16px auto;
+            max-width: 1000px;
             border-radius: 12px;
         }
         .form-ctrl {
@@ -533,8 +550,7 @@
     <header>
         <div class="header-logo">
             <img id="main-logo-img" src="logo.png.png" alt="큰옷 크레빅 평택점" 
-                 onerror="if (this.src.indexOf('logo.png') === -1) { this.src='logo.png'; } else { this.style.display='none'; document.getElementById('alt-logo').style.display='block'; }">
-            <h2 id="alt-logo" style="display:none; color:var(--primary); font-size:20px; font-weight:900;">큰옷 크레빅</h2>
+                 onerror="if(this.src.indexOf('logo.png')===-1){this.src='logo.png';}else if(this.src.indexOf('d41cb673-125b-4c0c-b742-efccddd350d1.png')===-1){this.src='d41cb673-125b-4c0c-b742-efccddd350d1.png';}">
         </div>
         <button class="btn-admin" onclick="toggleAdminMode()">
             <i class="fa-solid fa-gear"></i> <span id="admin-status-text">관리자</span>
@@ -543,7 +559,7 @@
 
     <div class="hero-container">
         <img id="main-store-img" src="store.jpg.jpg" alt="크레빅 평택점 매장" class="hero-img"
-             onerror="if (this.src.indexOf('store.jpg') === -1) { this.src='store.jpg'; }">
+             onerror="if(this.src.indexOf('store.jpg')===-1){this.src='store.jpg';}else if(this.src.indexOf('store_p002.jpg')===-1){this.src='store_p002.jpg';}">
         <div class="hero-overlay">
             <h1>큰옷 크레빅 평택점</h1>
             <p>크레빅 정품 컬렉션 & 빅사이즈 체형 맞춤 전문</p>
@@ -552,8 +568,8 @@
 
     <a href="https://crebig.com/html/lookbook_2026summer.php" target="_blank" class="lookbook-link-banner">
         <div>
-            <span class="txt-main">📖 CREBIG LOOKBOOK 화보 보기</span>
-            <span class="txt-sub">공식 쇼핑몰 룩북 컬렉션을 지금 확인하세요</span>
+            <span class="txt-main">📖 CREBIG 공식 룩북 화보 보기</span>
+            <span class="txt-sub">본사 공식 룩북 컬렉션을 확인하실 수 있습니다</span>
         </div>
         <i class="fa-solid fa-chevron-right" style="font-size: 14px;"></i>
     </a>
@@ -596,7 +612,9 @@
         </div>
     </div>
 
-    <div id="theme-sections-container"></div>
+    <div class="main-content">
+        <div id="theme-sections-container"></div>
+    </div>
 
     <div id="product-modal" onclick="closeModal(event)">
         <div class="modal-content" onclick="event.stopPropagation()">
@@ -617,7 +635,7 @@
                 </div>
                 <div class="modal-spec-item">
                     <strong>스타일링</strong>
-                    <span>크레빅 시즌 룩북 공식 제안 스타일</span>
+                    <span>크레빅 시즌 룩북 제안 코디</span>
                 </div>
             </div>
 
@@ -630,10 +648,8 @@
     </div>
 
     <div class="store-section">
-        <div class="section-title-wrap" style="padding: 0 0 10px 0;">
-            <span class="section-title">매장 안내</span>
-        </div>
         <div class="store-card">
+            <div class="section-title" style="margin-bottom: 14px;">매장 안내</div>
             <div class="store-info-row">
                 <i class="fa-solid fa-location-dot"></i>
                 <span class="label">주소</span>
@@ -669,7 +685,6 @@
     </div>
 
     <script>
-        // 크레빅 공식 룩북 테마 기반의 실제 제품 안내 데이터
         const DEFAULT_PRODUCTS = [
             {
                 tag: "룩북신상품",
@@ -700,4 +715,224 @@
             },
             {
                 tag: "체형커버추천",
-                name: "에어리
+                name: "에어리 시폰 레이어드 가디건",
+                price: "매장문의",
+                size: "FREE(77~110)",
+                color: "아이보리, 민트그레이, 블랙",
+                desc: "팔뚝과 힙 라인을 은은하게 감싸주는 가벼운 시폰 소재의 오픈 가디건입니다.\n민소매 원피스나 티셔츠 위에 매치하기 가장 좋은 필수 레이어드 아이템입니다.",
+                img: "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&q=80"
+            },
+            {
+                tag: "데일리쿨링룩",
+                name: "프리미엄 쿨코튼 슬릿 롱 티셔츠",
+                price: "매장문의",
+                size: "XL(77~88) ~ 4XL(110~120)",
+                color: "오트밀, 민트, 화이트, 블랙",
+                desc: "피부에 달라붙지 않는 쿨링 가공 코튼 원단으로 제작되었습니다.\n밑단 사이드 슬릿 처리로 활동성이 우수하며 와이드 팬츠와 완벽한 조화를 이룹니다.",
+                img: "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=600&q=80"
+            },
+            {
+                tag: "원피스/정장",
+                name: "모던 테일러드 린넨 반소매 자켓",
+                price: "매장문의",
+                size: "L(77) ~ 3XL(110)",
+                color: "베이지, 클래식네이비, 블랙",
+                desc: "출근룩 및 포멀한 모임을 위한 클래식 린넨 반소매 자켓입니다.\n빅사이즈 전용 패턴으로 설계되어 어깨와 암홀 라인이 편안하면서도 당당한 수트핏을 연출합니다.",
+                img: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80"
+            }
+        ];
+
+        let isAdmin = false;
+        let products = JSON.parse(localStorage.getItem('crebig_products_v2')) || DEFAULT_PRODUCTS;
+        let eventMsg = localStorage.getItem('crebig_event_v2') || "🌸 크레빅 시즌 룩북 신상품 입고! 평택점에서 직접 피팅해보세요";
+
+        // 화면 로드 즉시 렌더링
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('event-text').innerText = eventMsg;
+            document.getElementById('input-event').value = eventMsg;
+            renderThemedSections();
+        });
+
+        function toggleAdminMode() {
+            if (!isAdmin) {
+                const pass = prompt("관리자 비밀번호를 입력하세요 (기본: 1234)");
+                if (pass === "1234") {
+                    isAdmin = true;
+                    document.getElementById('admin-panel').style.display = 'block';
+                    document.getElementById('admin-status-text').innerText = '관리종료';
+                    document.body.classList.add('admin-active');
+                    renderThemedSections();
+                    alert("관리자 모드가 활성화되었습니다.");
+                } else if(pass !== null) {
+                    alert("비밀번호가 올바르지 않습니다.");
+                }
+            } else {
+                isAdmin = false;
+                document.getElementById('admin-panel').style.display = 'none';
+                document.getElementById('admin-status-text').innerText = '관리자';
+                document.body.classList.remove('admin-active');
+                renderThemedSections();
+            }
+        }
+
+        function renderThemedSections() {
+            const container = document.getElementById('theme-sections-container');
+            container.innerHTML = '';
+
+            const categories = ["룩북신상품", "체형커버추천", "데일리쿨링룩", "원피스/정장"];
+
+            categories.forEach(cat => {
+                const catProducts = products.filter(p => p.tag === cat);
+                if (catProducts.length === 0) return;
+
+                const sec = document.createElement('div');
+                sec.className = 'section-box';
+                sec.id = `theme-${cat}`;
+
+                let cardsHtml = '';
+                catProducts.forEach((item) => {
+                    const originalIdx = products.indexOf(item);
+                    cardsHtml += `
+                        <div class="product-card" onclick="openModal(${originalIdx})">
+                            <div class="card-admin-btns" onclick="event.stopPropagation()">
+                                <button class="btn-card-ctrl" onclick="editProduct(${originalIdx})">수정</button>
+                                <button class="btn-card-ctrl" style="background:#dc3545;" onclick="deleteProduct(${originalIdx})">삭제</button>
+                            </div>
+                            <img src="${item.img}" alt="${item.name}" class="product-img" onerror="this.src='https://via.placeholder.com/300x350?text=CREBIG'">
+                            <div class="product-info">
+                                <span class="prod-tag">${item.tag}</span>
+                                <div class="prod-title">${item.name}</div>
+                                <div class="prod-desc">${item.desc}</div>
+                                <div class="prod-price">${item.price}</div>
+                            </div>
+                        </div>
+                    `;
+                });
+
+                sec.innerHTML = `
+                    <div class="section-title-wrap">
+                        <span class="section-title">${cat}</span>
+                        <span class="section-desc">👉 터치하여 상세정보 보기</span>
+                    </div>
+                    <div class="horizontal-scroll-list">
+                        ${cardsHtml}
+                    </div>
+                `;
+                container.appendChild(sec);
+            });
+        }
+
+        function openModal(idx) {
+            const item = products[idx];
+            document.getElementById('modal-img').src = item.img || 'https://via.placeholder.com/600x600?text=CREBIG';
+            document.getElementById('modal-tag').innerText = item.tag;
+            document.getElementById('modal-title').innerText = item.name;
+            document.getElementById('modal-price').innerText = item.price;
+            document.getElementById('modal-size').innerText = item.size || "L ~ 4XL (빅사이즈 전용)";
+            document.getElementById('modal-color').innerText = item.color || "매장 내 다양한 컬러 구비";
+            document.getElementById('modal-desc').innerText = item.desc || "편안하고 멋스러운 핏의 크레빅 추천 아이템입니다.";
+
+            const modal = document.getElementById('product-modal');
+            modal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(e) {
+            if (e.target.id === 'product-modal') {
+                closeModalDirect();
+            }
+        }
+        function closeModalDirect() {
+            document.getElementById('product-modal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        function scrollToTheme(theme) {
+            document.querySelectorAll('.theme-chip').forEach(c => c.classList.remove('active'));
+            event.target.classList.add('active');
+
+            if (theme === 'all') {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            } else {
+                const target = document.getElementById(`theme-${theme}`);
+                if (target) {
+                    const yOffset = -140;
+                    const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+                    window.scrollTo({ top: y, behavior: 'smooth' });
+                }
+            }
+        }
+
+        function saveEventText() {
+            const val = document.getElementById('input-event').value;
+            if (!val.trim()) return;
+            eventMsg = val;
+            localStorage.setItem('crebig_event_v2', eventMsg);
+            document.getElementById('event-text').innerText = eventMsg;
+            alert("공지 이벤트 문구가 수정되었습니다.");
+        }
+
+        function saveProduct() {
+            const editIdx = parseInt(document.getElementById('edit-idx').value);
+            const tag = document.getElementById('prod-tag').value;
+            const name = document.getElementById('prod-name').value;
+            const price = document.getElementById('prod-price').value || "매장문의";
+            const size = document.getElementById('prod-sizes').value || "L ~ 4XL";
+            const color = document.getElementById('prod-colors').value || "매장 문의";
+            const img = document.getElementById('prod-img').value || "https://images.unsplash.com/photo-1598554747436-c9293d6a588f?w=600&q=80";
+            const desc = document.getElementById('prod-desc').value;
+
+            if (!name.trim()) return alert("상품명을 입력해주세요.");
+
+            const newProd = { tag, name, price, size, color, img, desc };
+
+            if (editIdx >= 0) {
+                products[editIdx] = newProd;
+            } else {
+                products.unshift(newProd);
+            }
+
+            localStorage.setItem('crebig_products_v2', JSON.stringify(products));
+            cancelEdit();
+            renderThemedSections();
+            alert("상품 정보가 저장되었습니다.");
+        }
+
+        function editProduct(idx) {
+            const item = products[idx];
+            document.getElementById('edit-idx').value = idx;
+            document.getElementById('prod-tag').value = item.tag;
+            document.getElementById('prod-name').value = item.name;
+            document.getElementById('prod-price').value = item.price;
+            document.getElementById('prod-sizes').value = item.size || "";
+            document.getElementById('prod-colors').value = item.color || "";
+            document.getElementById('prod-img').value = item.img;
+            document.getElementById('prod-desc').value = item.desc;
+
+            document.getElementById('btn-save-prod').innerText = "수정 완료";
+            document.getElementById('btn-cancel-edit').style.display = "inline-block";
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function cancelEdit() {
+            document.getElementById('edit-idx').value = "-1";
+            document.getElementById('prod-name').value = "";
+            document.getElementById('prod-price').value = "";
+            document.getElementById('prod-sizes').value = "";
+            document.getElementById('prod-colors').value = "";
+            document.getElementById('prod-img').value = "";
+            document.getElementById('prod-desc').value = "";
+            document.getElementById('btn-save-prod').innerText = "상품 저장";
+            document.getElementById('btn-cancel-edit').style.display = "none";
+        }
+
+        function deleteProduct(idx) {
+            if (confirm("이 상품을 삭제하시겠습니까?")) {
+                products.splice(idx, 1);
+                localStorage.setItem('crebig_products_v2', JSON.stringify(products));
+                renderThemedSections();
+            }
+        }
+    </script>
+</body>
+</html>
