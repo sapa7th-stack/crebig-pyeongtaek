@@ -1,336 +1,236 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>크레빅 평택점 | BIG LOOK BRAND</title>
-
-<style>
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-body {
-    font-family: Arial, "Noto Sans KR", sans-serif;
-    color: #222;
-    background: #fff;
-    line-height: 1.6;
-}
-
-header {
-    padding: 22px 20px;
-    text-align: center;
-    border-bottom: 1px solid #eee;
-    position: sticky;
-    top: 0;
-    background: rgba(255,255,255,0.95);
-    z-index: 10;
-}
-
-.logo {
-    font-size: 30px;
-    font-weight: 900;
-    letter-spacing: 3px;
-}
-
-.logo-sub {
-    font-size: 11px;
-    letter-spacing: 3px;
-    margin-top: -5px;
-}
-
-.hero {
-    min-height: 560px;
-    padding: 100px 25px 70px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    background: linear-gradient(135deg, #f7f7f7, #eeeeee);
-}
-
-.hero-content h1 {
-    font-size: 42px;
-    line-height: 1.2;
-    margin-bottom: 20px;
-}
-
-.hero-content h1 span {
-    display: block;
-}
-
-.hero-content p {
-    font-size: 17px;
-    color: #666;
-    margin-bottom: 35px;
-}
-
-.btn {
-    display: inline-block;
-    padding: 14px 28px;
-    border-radius: 30px;
-    text-decoration: none;
-    font-weight: bold;
-    margin: 5px;
-}
-
-.btn-dark {
-    background: #222;
-    color: white;
-}
-
-.btn-white {
-    background: white;
-    color: #222;
-    border: 1px solid #ddd;
-}
-
-section {
-    padding: 70px 20px;
-    max-width: 1100px;
-    margin: auto;
-}
-
-.section-title {
-    text-align: center;
-    margin-bottom: 40px;
-}
-
-.section-title h2 {
-    font-size: 30px;
-    margin-bottom: 8px;
-}
-
-.section-title p {
-    color: #777;
-}
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.card {
-    padding: 35px 20px;
-    text-align: center;
-    background: #f7f7f7;
-    border-radius: 18px;
-}
-
-.card-icon {
-    font-size: 42px;
-    margin-bottom: 15px;
-}
-
-.card h3 {
-    margin-bottom: 8px;
-}
-
-.card p {
-    color: #777;
-    font-size: 14px;
-}
-
-.store {
-    background: #f7f7f7;
-    max-width: none;
-}
-
-.store-inner {
-    max-width: 900px;
-    margin: auto;
-    text-align: center;
-}
-
-.store-info {
-    margin-top: 25px;
-    font-size: 17px;
-}
-
-.store-info p {
-    margin: 8px 0;
-}
-
-.highlight {
-    font-weight: bold;
-}
-
-footer {
-    background: #222;
-    color: white;
-    text-align: center;
-    padding: 35px 20px;
-}
-
-footer p {
-    font-size: 13px;
-    color: #bbb;
-    margin-top: 8px;
-}
-
-@media (max-width: 700px) {
-
-    .hero {
-        min-height: 520px;
-    }
-
-    .hero-content h1 {
-        font-size: 34px;
-    }
-
-    .cards {
-        grid-template-columns: 1fr;
-    }
-
-    section {
-        padding: 55px 18px;
-    }
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>크레빅 평택점 | 빅사이즈 여성의류 전문점</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+            color: #222;
+            background: #fdfdfd;
+            line-height: 1.6;
+        }
+        header {
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #f0f0f0;
+            position: sticky;
+            top: 0;
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(5px);
+            z-index: 100;
+        }
+        .logo {
+            font-size: 26px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            color: #111;
+        }
+        .logo-sub {
+            font-size: 11px;
+            letter-spacing: 3px;
+            color: #888;
+            margin-top: 2px;
+        }
+        .hero {
+            padding: 70px 20px 50px;
+            text-align: center;
+            background: linear-gradient(180deg, #f7f8fa 0%, #ffffff 100%);
+        }
+        .hero h1 {
+            font-size: 32px;
+            line-height: 1.35;
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+        .hero h1 span {
+            color: #e65c00;
+            display: block;
+        }
+        .hero p {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 30px;
+        }
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 13px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 15px;
+            transition: all 0.2s ease;
+        }
+        .btn-call {
+            background: #111;
+            color: #fff;
+        }
+        .btn-map {
+            background: #03c75a;
+            color: #fff;
+        }
+        .btn-insta {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            color: #fff;
+        }
+        section {
+            padding: 50px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .section-title h2 {
+            font-size: 24px;
+            margin-bottom: 6px;
+        }
+        .section-title p {
+            color: #777;
+            font-size: 14px;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+        }
+        .card {
+            padding: 24px;
+            text-align: center;
+            background: #ffffff;
+            border: 1px solid #ebebeb;
+            border-radius: 12px;
+        }
+        .card-icon {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        .card h3 {
+            font-size: 17px;
+            margin-bottom: 6px;
+        }
+        .card p {
+            color: #666;
+            font-size: 13px;
+        }
+        .store-box {
+            background: #fafafa;
+            border: 1px solid #eaeaea;
+            border-radius: 12px;
+            padding: 25px 20px;
+            text-align: center;
+        }
+        .store-info-list {
+            list-style: none;
+            margin: 20px 0;
+            text-align: left;
+            display: inline-block;
+        }
+        .store-info-list li {
+            margin: 8px 0;
+            font-size: 15px;
+            color: #333;
+        }
+        footer {
+            background: #1a1a1a;
+            color: #999;
+            text-align: center;
+            padding: 35px 20px;
+            font-size: 12px;
+            line-height: 1.8;
+        }
+        footer .footer-logo {
+            font-size: 16px;
+            font-weight: bold;
+            color: #fff;
+            margin-bottom: 5px;
+        }
+    </style>
 </head>
-
 <body>
 
 <header>
     <div class="logo">CREBIG</div>
-    <div class="logo-sub">BIG LOOK BRAND</div>
+    <div class="logo-sub">PYEONGTAEK STORE</div>
 </header>
 
 <section class="hero">
-
-    <div class="hero-content">
-
-        <h1>
-            나에게 맞는 옷,
-            <span>당당하게 입자.</span>
-        </h1>
-
-        <p>
-            편안함과 스타일을 함께 생각하는<br>
-            빅사이즈 여성의류 전문점
-        </p>
-
-        <a href="#store" class="btn btn-dark">매장 알아보기</a>
-
-        <a href="#collection" class="btn btn-white">상품 보기</a>
-
+    <h1>
+        나에게 딱 맞는 핏,
+        <span>당당하고 편안한 스타일</span>
+    </h1>
+    <p>
+        빅사이즈 여성의류 전문 브랜드 <b>크레빅 평택점</b>에 오신 것을 환영합니다.
+    </p>
+    <div class="cta-buttons">
+        <a href="tel:031-0000-0000" class="btn btn-call">📞 전화 문의</a>
+        <a href="https://map.naver.com" target="_blank" class="btn btn-map">📍 네이버 지도</a>
+        <a href="https://instagram.com" target="_blank" class="btn btn-insta">📷 인스타그램</a>
     </div>
-
 </section>
 
-
-<section id="collection">
-
+<section id="services">
     <div class="section-title">
-
-        <h2>CREBIG STYLE</h2>
-
-        <p>
-            다양한 체형을 위한 편안하고 멋진 스타일
-        </p>
-
+        <h2>크레빅 스타일 가이드</h2>
+        <p>체형 고민을 해결해 주는 감각적인 데일리룩</p>
     </div>
-
-
     <div class="cards">
-
         <div class="card">
-
             <div class="card-icon">👗</div>
-
-            <h3>빅사이즈 여성의류</h3>
-
-            <p>
-                다양한 사이즈와 스타일을<br>
-                편안하게 만나보세요.
-            </p>
-
+            <h3>트렌디 빅사이즈 룩</h3>
+            <p>사이즈 걱정 없이 세련된 핏을 경험해보세요.</p>
         </div>
-
-
         <div class="card">
-
             <div class="card-icon">✨</div>
-
-            <h3>신상품</h3>
-
-            <p>
-                매일 새롭게 만나는<br>
-                트렌디한 스타일
-            </p>
-
+            <h3>체형 커버 맞춤 코디</h3>
+            <p>장점은 살리고 편안함은 극대화한 데일리 스타일링.</p>
         </div>
-
-
         <div class="card">
-
-            <div class="card-icon">❤️</div>
-
-            <h3>추천 스타일</h3>
-
-            <p>
-                체형과 취향에 맞는<br>
-                데일리 코디
-            </p>
-
+            <div class="card-icon">🛍️</div>
+            <h3>매장 피팅 서비스</h3>
+            <p>직접 입어보고 나에게 꼭 맞는 옷을 선택하세요.</p>
         </div>
-
     </div>
-
 </section>
 
-
-<section class="store" id="store">
-
-    <div class="store-inner">
-
-        <div class="section-title">
-
-            <h2>크레빅 평택점</h2>
-
-            <p>
-                직접 입어보고 편안하게 선택하세요.
-            </p>
-
-        </div>
-
-
-        <div class="store-info">
-
-            <p>📍 <span class="highlight">평택 크레빅</span></p>
-
-            <p>👗 빅사이즈 여성의류 전문점</p>
-
-            <p>🛍️ 편안하고 자신감 있는 BIG LOOK</p>
-
-        </div>
-
-
-        <br>
-
-        <a href="#" class="btn btn-dark">
-            매장 위치 확인
-        </a>
-
+<section id="store">
+    <div class="section-title">
+        <h2>매장 안내</h2>
+        <p>편안하게 방문하셔서 다양한 스타일을 만나보세요.</p>
     </div>
-
+    <div class="store-box">
+        <ul class="store-info-list">
+            <li><b>📍 주소 :</b> 경기 평택시 매장 상세 주소 입력</li>
+            <li><b>⏰ 영업시간 :</b> 10:30 ~ 20:30 (연중무휴)</li>
+            <li><b>🚗 주차 :</b> 건물 내 주차 가능</li>
+            <li><b>👗 취급품목 :</b> 여성 빅사이즈 의류, 잡화 등</li>
+        </ul>
+        <div class="cta-buttons" style="margin-top: 15px;">
+            <a href="tel:031-0000-0000" class="btn btn-call">매장으로 전화 걸기</a>
+        </div>
+    </div>
 </section>
-
 
 <footer>
-
-    <div class="logo">CREBIG</div>
-
-    <p>BIG LOOK BRAND</p>
-
+    <div class="footer-logo">크레빅 평택점 (CREBIG)</div>
+    <p>경기 평택시 크레빅 평택점 | 대표전화: 031-000-0000</p>
     <p>© CREBIG PYEONGTAEK. All Rights Reserved.</p>
-
 </footer>
-
 
 </body>
 </html>
