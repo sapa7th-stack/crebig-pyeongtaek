@@ -33,6 +33,7 @@
       --serif: 'Hahmlet', 'AppleMyungjo', 'Nanum Myeongjo', Georgia, serif;
       --mono: ui-monospace, 'SF Mono', Menlo, monospace;
       --tab-h: 60px;
+      color-scheme: light dark;
     }
 
     @media (prefers-color-scheme: dark) {
@@ -67,7 +68,7 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.55;
-      padding: 14px 14px calc(var(--tab-h) + 26px + env(safe-area-inset-bottom));
+      padding: calc(14px + env(safe-area-inset-top)) calc(14px + env(safe-area-inset-right)) calc(var(--tab-h) + 26px + env(safe-area-inset-bottom)) calc(14px + env(safe-area-inset-left));
       overscroll-behavior-y: contain;
     }
 
@@ -162,7 +163,7 @@
     .panel.active { display: block; }
 
     @media (min-width: 820px) {
-      body { padding: 20px 24px 44px; }
+      body { padding: calc(20px + env(safe-area-inset-top)) 24px 44px; }
       .layout {
         grid-template-columns: 380px minmax(0, 1fr);
         grid-template-areas:
@@ -293,6 +294,13 @@
     .row-2 {
       display: grid;
       grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .row-date {
+      display: grid;
+      grid-template-columns: minmax(0, 150px) minmax(0, 1fr);
       gap: 8px;
       margin-top: 8px;
     }
@@ -851,7 +859,7 @@
               <button type="button" class="chip" data-city="다낭">다낭</button>
               <button type="button" class="chip" data-city="기타">직접 입력</button>
             </div>
-            <div class="row-2">
+            <div class="row-date">
               <input type="date" id="tripDateInput" aria-label="날짜" />
               <input type="text" id="placeInput" placeholder="장소 (예: 포나가르 사원)" />
             </div>
@@ -1265,8 +1273,8 @@
           });
         });
         chain.then(function () {
-          if (done) {
-            setStatus(done + '장 준비됐어요.' + (failed ? ' ' + failed + '장은 읽지 못했어요.' : '') + ' 아래에서 담기를 눌러 주세요.');
+          if (pendingPhotos.length) {
+            setStatus('사진 ' + pendingPhotos.length + '장 준비됐어요.' + (failed ? ' 이번에 고른 ' + failed + '장은 읽지 못했어요.' : '') + ' 아래에서 담기를 눌러 주세요.');
           } else {
             setStatus('사진을 읽지 못했어요. 다른 사진으로 다시 해 보세요.');
           }
@@ -1914,7 +1922,7 @@
         expenses.forEach(function (x) {
           if (x.spentOn !== lastDay) {
             lastDay = x.spentOn;
-            expenseList.appendChild(el('div', 'expense-day', x.spentOn + ' (' + (dateKo(x.spentOn).split(' (')[1] || '') + ')'));
+            expenseList.appendChild(el('div', 'expense-day', dateKo(x.spentOn) || x.spentOn));
           }
           var row = el('div', 'expense-row');
           row.appendChild(el('span', 'expense-cat', x.category || '기타'));
