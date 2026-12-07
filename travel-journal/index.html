@@ -9,6 +9,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="나만의 여행기" />
   <meta name="format-detection" content="telephone=no" />
+  <meta name="robots" content="noindex, nofollow" />
   <meta name="theme-color" content="#faf8f5" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#141312" media="(prefers-color-scheme: dark)" />
   <meta name="description" content="사진과 함께 여행기를 쓰고, 쓴 돈을 기록하는 나만의 여행 앱" />
@@ -70,6 +71,7 @@
       line-height: 1.55;
       padding: calc(14px + env(safe-area-inset-top)) calc(14px + env(safe-area-inset-right)) calc(var(--tab-h) + 26px + env(safe-area-inset-bottom)) calc(14px + env(safe-area-inset-left));
       overscroll-behavior-y: contain;
+      overflow-x: hidden;
     }
 
     body.no-scroll {
@@ -154,12 +156,12 @@
     /* ---------- layout ---------- */
     .layout {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 16px;
       align-items: start;
     }
 
-    .panel { display: none; }
+    .panel { display: none; min-width: 0; }
     .panel.active { display: block; }
 
     @media (min-width: 820px) {
@@ -823,7 +825,7 @@
     <header class="hero">
       <div>
         <h1 class="hero-title">📷 나만의 여행기</h1>
-        <p class="hero-sub">사진 한 장이면 오늘의 여행기가 완성돼요</p>
+        <p class="hero-sub">사진 한 장이면 여행기가 완성돼요</p>
       </div>
       <span class="trip-badge" id="tripProgressBadge">12월 베트남 · 19박 20일</span>
     </header>
